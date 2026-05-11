@@ -61,7 +61,7 @@ const temas = {
 };
 
 // botaoXStyle é gerado com base no tema para funcionar em light e dark
-const getBotaoXStyle = (t) => ({
+const getBotaoXStyle = (t: { borderInput: string; inputBg: string; textMuted: string }) => ({
   position: "absolute", right: 10, top: "50%", transform: "translateY(-50%)",
   width: 34, height: 34, borderRadius: "50%",
   border: `1px solid ${t.borderInput}`,
